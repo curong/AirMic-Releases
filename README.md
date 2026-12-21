@@ -1,5 +1,15 @@
 [![AirMic · 휴대폰을 PC 마이크로](docs/cover.png)](https://curong.github.io/AirMic-Releases/)
 
+## AirMic Next 1.0.0 Alpha 1
+
+[실험판 연결 안내](https://curong.github.io/AirMic-Releases/#next) · [GitHub 릴리즈](https://github.com/curong/AirMic-Releases/releases/tag/v1.0.0-alpha.1)
+
+**휴대폰과 컴퓨터 양쪽 모두 Next를 설치하세요.** 기존 0.10과 함께 설치할 수 있지만 QR은 호환되지 않습니다. 기본 설정에서는 연결 즉시 음성이 전달됩니다. 사용 후 휴대폰에서 전송을 중지하세요.
+
+[Windows EXE](https://github.com/curong/AirMic-Releases/releases/download/v1.0.0-alpha.1/AirMic-Next.exe) · [갤럭시 APK](https://github.com/curong/AirMic-Releases/releases/download/v1.0.0-alpha.1/AirMic-Next-android-arm64.apk) · [macOS DMG](https://github.com/curong/AirMic-Releases/releases/download/v1.0.0-alpha.1/AirMic-Next-mac-universal.dmg) · [Linux DEB](https://github.com/curong/AirMic-Releases/releases/download/v1.0.0-alpha.1/AirMic-Next-linux-amd64.deb)
+
+Windows 코드 서명과 Mac 공증 전입니다. Android는 테스트 서명을 사용합니다. iPhone 설치용 파일은 없습니다. 자동 설치 업데이트와 자동 재연결은 아직 지원하지 않습니다.
+
 ## AirMic 공개 베타 · Windows 0.10.2 / 그 외 0.10.0
 
 [다운로드 페이지](https://curong.github.io/AirMic-Releases/) · [버전 기록과 SHA-256](https://github.com/curong/AirMic-Releases/releases) · [문제 신고](https://github.com/curong/AirMic-Releases/issues)

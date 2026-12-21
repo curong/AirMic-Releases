@@ -29,3 +29,11 @@
 ## macOS 및 Linux
 
 Rust 수신기의 의존성 목록과 외부 라이선스 고지는 배포 파일의 THIRD-PARTY.txt에 포함되어 있습니다. Mac에서는 AirMic.app/Contents/Resources에 있습니다. QRCode for JavaScript의 MIT 고지는 QR-LICENSE.txt에 있습니다. [BlackHole](https://github.com/ExistentialAudio/BlackHole)과 Chrome, PulseAudio 및 PipeWire는 별도로 설치하며 배포 파일에 포함하지 않습니다.
+
+## AirMic Next 1.0.0 Alpha 1
+
+[AirMic Next 의존성 및 라이선스 고지문](https://raw.githubusercontent.com/curong/AirMic-Releases/main/notices/AirMic-Next-1.0.0-alpha.1.txt)에는 Rust 패키지와 Tauri JavaScript 패키지의 고지 및 Android APK 내 라이선스 문서가 포함됩니다. 빌드 도구와 운영체제별 의존성이 함께 표시될 수 있습니다.
+
+- 음성 입출력에 CPAL, 화면과 운영체제 통합에 Tauri, 전송에 rustls, QR 생성에 qrcode를 사용합니다.
+- Android의 QR 인식에는 Tauri Barcode Scanner와 Google ML Kit를 사용합니다. Google로 성능 및 사용 통계가 전송될 수 있습니다. [ML Kit 약관 및 개인정보 안내](https://developers.google.com/ml-kit/terms)
+- VB-CABLE과 BlackHole은 별도 설치합니다. 0.10용 Flutter 관련 안내는 기존 앱에만 해당합니다.

@@ -9,5 +9,11 @@
   "receiver": {
     "version": "0.10.0",
     "build": 12
+  },
+  "next": {
+    "version": "1.0.0-alpha.1",
+    "build": 1,
+    "tag": "v1.0.0-alpha.1",
+    "url": "https://github.com/curong/AirMic-Releases/releases/tag/v1.0.0-alpha.1"
   }
 }
