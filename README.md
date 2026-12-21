@@ -24,3 +24,5 @@ Windows 실행 파일은 코드 서명 전입니다. [WebView2](https://develope
 현재 업데이트는 위 링크에서 직접 내려받아 설치합니다. 이 저장소는 설치 파일과 사용 안내를 제공합니다.
 
 [외부 소프트웨어 및 라이선스](THIRD_PARTY.md)
+
+Android QR 스캔에 쓰이는 Google ML Kit는 성능과 사용 통계를 Google로 전송합니다. [자세히 보기](https://developers.google.com/ml-kit/terms)
