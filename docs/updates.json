@@ -1,0 +1,13 @@
+{
+  "android": {
+    "sha256": "5b4798fddfa91434073e82c9f3f850a1da76a57299009e5bf673af5afaf71e07",
+    "notes": "업데이트 확인과 서명 검증, Android 설치 승인을 지원합니다.",
+    "tag": "v0.10.0-beta.1",
+    "version": "0.10.0",
+    "build": 12
+  },
+  "receiver": {
+    "version": "0.10.0",
+    "build": 12
+  }
+}

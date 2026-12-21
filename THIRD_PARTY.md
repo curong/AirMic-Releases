@@ -25,3 +25,7 @@
 - Android의 QR 스캔에는 Google ML Kit Barcode Scanning 17.3.0이 사용됩니다. 스캔은 기기에서 처리됩니다. ML Kit는 Google에 API 성능과 사용 통계를 보내며 모델 업데이트 등을 위해 서버에 접속할 수 있습니다. [Google ML Kit 약관과 개인정보 안내](https://developers.google.com/ml-kit/terms) · [Google 개인정보처리방침](https://policies.google.com/privacy)
 - 음성 연결에 사용되는 네이티브 WebRTC는 Flutter 플러그인과 별도입니다. [WebRTC 라이선스](https://webrtc.googlesource.com/src/+/refs/heads/main/LICENSE) · [특허 안내](https://webrtc.googlesource.com/src/+/refs/heads/main/PATENTS)
 - Eclipse Jakarta Dependency Injection은 Apache-2.0을 따릅니다. [APK에 포함된 고지](notices/Jakarta-NOTICE.md) · [라이선스](notices/Apache.txt)
+
+## macOS 및 Linux
+
+Rust 수신기의 의존성 목록과 외부 라이선스 고지는 배포 파일의 THIRD-PARTY.txt에 포함되어 있습니다. Mac에서는 AirMic.app/Contents/Resources에 있습니다. QRCode for JavaScript의 MIT 고지는 QR-LICENSE.txt에 있습니다. [BlackHole](https://github.com/ExistentialAudio/BlackHole)과 Chrome, PulseAudio 및 PipeWire는 별도로 설치하며 배포 파일에 포함하지 않습니다.
