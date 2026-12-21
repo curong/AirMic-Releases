@@ -1,12 +1,12 @@
 [![AirMic · 휴대폰을 PC 마이크로](docs/cover.png)](https://curong.github.io/AirMic-Releases/)
 
-## AirMic 공개 베타 · 0.10.0
+## AirMic 공개 베타 · Windows 0.10.1 / 그 외 0.10.0
 
 [다운로드 페이지](https://curong.github.io/AirMic-Releases/) · [버전 기록과 SHA-256](https://github.com/curong/AirMic-Releases/releases) · [문제 신고](https://github.com/curong/AirMic-Releases/issues)
 
 | 기기 | 파일 | 설치 방법 |
 |---|---|---|
-| Windows 10·11 x64 | [Windows ZIP](https://github.com/curong/AirMic-Releases/releases/download/v0.10.0-beta.1/AirMic-Windows-0.10.0-x64.zip) | 전체 압축 해제 후 `AirMic-Windows.exe` 실행 |
+| Windows 10·11 x64 | [Windows ZIP](https://github.com/curong/AirMic-Releases/releases/download/v0.10.1-beta.1/AirMic-Windows-0.10.1-x64.zip) | 전체 압축 해제 후 `AirMic-Windows.exe` 실행 |
 | 갤럭시 등 Android ARM64 | [Android APK](https://github.com/curong/AirMic-Releases/releases/download/v0.10.0-beta.1/AirMic-Galaxy-0.10.0.apk) | 휴대폰에서 APK를 열어 설치 |
 | macOS Apple Silicon · Intel | [DMG](https://github.com/curong/AirMic-Releases/releases/download/v0.10.0-beta.1/AirMic-macOS-0.10.0-universal.dmg) | 실험판 · Apple 공증 전 |
 | Linux x86-64 | [tar.gz](https://github.com/curong/AirMic-Releases/releases/download/v0.10.0-beta.1/AirMic-Linux-0.10.0-x86_64.tar.gz) | 실험판 · pactl 필요 |
@@ -34,8 +34,9 @@ Chrome에서 오디오 시작을 누르고 권한을 허용한 뒤 휴대폰으�
 
 ### 업데이트
 
-0.10.0은 직접 설치하세요. 이후 버전부터 실행 시 GitHub Pages에서 업데이트를 확인합니다. Windows는 사용자 동의 후 자동으로 설치하고 재시작합니다. Android는 시스템 설치 승인이 필요합니다. 음성 전송 중에는 설치를 보류합니다.
+Windows 0.10.1과 Android 0.10.0은 직접 설치하세요. 이후 버전부터 실행 시 GitHub Pages에서 업데이트를 확인합니다. Windows는 사용자 동의 후 자동으로 설치하고 재시작합니다. Android는 시스템 설치 승인이 필요합니다. 음성 전송 중에는 설치를 보류합니다.
 
 [외부 소프트웨어 및 라이선스](THIRD_PARTY.md)
 
 Android QR 스캔에 쓰이는 Google ML Kit는 성능과 사용 통계를 Google로 전송합니다. [자세히 보기](https://developers.google.com/ml-kit/terms)
+
