@@ -11,9 +11,13 @@
     "build": 12
   },
   "next": {
-    "version": "1.0.0-alpha.1",
-    "build": 1,
-    "tag": "v1.0.0-alpha.1",
-    "url": "https://github.com/curong/AirMic-Releases/releases/tag/v1.0.0-alpha.1"
+    "version": "1.0.0-alpha.6",
+    "build": 6,
+    "tag": "v1.0.0-alpha.6",
+    "url": "https://github.com/curong/AirMic-Releases/releases/tag/v1.0.0-alpha.6",
+    "platforms": [
+      "windows",
+      "android"
+    ]
   }
 }
