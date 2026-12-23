@@ -1,16 +1,18 @@
 [![AirMic · 휴대폰을 PC 마이크로](docs/cover.png)](https://curong.github.io/AirMic-Releases/)
 
-## AirMic Next · Windows Alpha 7 / Android Alpha 6
+## AirMic Next · 1.0.0 Alpha 8 · Windows / Android
 
-[Windows x64 EXE](https://github.com/curong/AirMic-Releases/releases/download/v1.0.0-alpha.7/AirMic-Next.exe) · [갤럭시 ARM64 APK](https://github.com/curong/AirMic-Releases/releases/download/v1.0.0-alpha.6/AirMic-Next-android-arm64.apk)
+[Windows x64 EXE](https://github.com/curong/AirMic-Releases/releases/download/v1.0.0-alpha.8/AirMic-Next.exe) · [갤럭시 ARM64 APK](https://github.com/curong/AirMic-Releases/releases/download/v1.0.0-alpha.8/AirMic-Next-android-arm64.apk)
 
 PC에서 **기기 기억하기**를 선택하고 QR을 한 번 스캔하세요. 이후 휴대폰에서 **최근 연결**을 누르면 등록된 PC로 음성을 보냅니다. 기본값은 항상 전달입니다. 마이크 사용을 끝내려면 휴대폰에서 **전송 중지**를 누르세요.
 
 Windows에서 Tailscale이 늦게 켜지거나 등록된 주소가 다시 활성화되면 AirMic이 2초마다 확인해 연결 대기를 자동으로 재개합니다.
 
-갤럭시 Alpha 6은 그대로 사용하세요. Windows는 코드 서명 전이며 Alpha 6보다 오래된 Android 앱은 서명이 다르면 이전 Next 앱을 삭제해야 할 수 있습니다. 삭제하면 설정이 초기화됩니다. 기존 0.10과는 QR이 호환되지 않습니다.
+Windows에서 ×를 누르면 트레이에서 수신을 계속합니다. 완전히 종료하려면 트레이 메뉴에서 종료를 선택하세요. 갤럭시는 화면 잠금 중 전송을 유지하도록 개선했고, 등록된 PC와 전송 중 통신이 끊기면 약 5분간 재연결을 시도합니다. 각 기기의 연결 기록에서 최근 100건을 볼 수 있습니다.
 
-[설치 안내](https://curong.github.io/AirMic-Releases/#next) · [변경 사항과 SHA-256](https://github.com/curong/AirMic-Releases/releases/tag/v1.0.0-alpha.7) · [Mac 및 Linux 이전 Alpha 1](https://github.com/curong/AirMic-Releases/releases/tag/v1.0.0-alpha.1)
+갤럭시 Alpha 6은 서명이 달라 기존 AirMic Next를 삭제한 뒤 설치해야 합니다. 삭제하면 등록과 설정, 권한이 초기화됩니다. 재설치 후 PC에서 연결 종료 → 등록 삭제 → 기기 기억하기 → 연결 QR 만들기 순서로 진행하고 휴대폰에서 다시 스캔하세요. Windows는 코드 서명 전입니다. 기존 0.10과는 QR이 호환되지 않습니다.
+
+[설치 안내](https://curong.github.io/AirMic-Releases/#next) · [변경 사항과 SHA-256](https://github.com/curong/AirMic-Releases/releases/tag/v1.0.0-alpha.8) · [Mac 및 Linux 이전 Alpha 1](https://github.com/curong/AirMic-Releases/releases/tag/v1.0.0-alpha.1)
 
 ## AirMic 공개 베타 · Windows 0.10.2 / 그 외 0.10.0
 

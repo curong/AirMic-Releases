@@ -11,18 +11,27 @@
     "build": 12
   },
   "next": {
-    "version": "1.0.0-alpha.7",
-    "build": 7,
-    "tag": "v1.0.0-alpha.7",
-    "url": "https://github.com/curong/AirMic-Releases/releases/tag/v1.0.0-alpha.7",
+    "version": "1.0.0-alpha.8",
+    "build": 8,
+    "tag": "v1.0.0-alpha.8",
+    "url": "https://github.com/curong/AirMic-Releases/releases/tag/v1.0.0-alpha.8",
     "platforms": [
-      "windows"
+      "windows",
+      "android"
     ],
+    "windows": {
+      "version": "1.0.0-alpha.8",
+      "build": 8,
+      "tag": "v1.0.0-alpha.8",
+      "url": "https://github.com/curong/AirMic-Releases/releases/tag/v1.0.0-alpha.8",
+      "sha256": "ac36090c5b9890b40e90303baad35810a93cc1c1baba62abe077aecb41105f9d"
+    },
     "android": {
-      "version": "1.0.0-alpha.6",
-      "build": 6,
-      "tag": "v1.0.0-alpha.6",
-      "url": "https://github.com/curong/AirMic-Releases/releases/tag/v1.0.0-alpha.6"
+      "version": "1.0.0-alpha.8",
+      "build": 8,
+      "tag": "v1.0.0-alpha.8",
+      "url": "https://github.com/curong/AirMic-Releases/releases/tag/v1.0.0-alpha.8",
+      "sha256": "9f35f0958d60d0cf5abcc64fd578773b50d4560c2b7e19ab18a89e02dfe59723"
     }
   }
 }
