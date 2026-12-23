@@ -11,13 +11,18 @@
     "build": 12
   },
   "next": {
-    "version": "1.0.0-alpha.6",
-    "build": 6,
-    "tag": "v1.0.0-alpha.6",
-    "url": "https://github.com/curong/AirMic-Releases/releases/tag/v1.0.0-alpha.6",
+    "version": "1.0.0-alpha.7",
+    "build": 7,
+    "tag": "v1.0.0-alpha.7",
+    "url": "https://github.com/curong/AirMic-Releases/releases/tag/v1.0.0-alpha.7",
     "platforms": [
-      "windows",
-      "android"
-    ]
+      "windows"
+    ],
+    "android": {
+      "version": "1.0.0-alpha.6",
+      "build": 6,
+      "tag": "v1.0.0-alpha.6",
+      "url": "https://github.com/curong/AirMic-Releases/releases/tag/v1.0.0-alpha.6"
+    }
   }
 }

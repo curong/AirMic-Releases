@@ -1,14 +1,16 @@
 [![AirMic · 휴대폰을 PC 마이크로](docs/cover.png)](https://curong.github.io/AirMic-Releases/)
 
-## AirMic Next 1.0.0 Alpha 6
+## AirMic Next · Windows Alpha 7 / Android Alpha 6
 
-[Windows x64 EXE](https://github.com/curong/AirMic-Releases/releases/download/v1.0.0-alpha.6/AirMic-Next.exe) · [갤럭시 ARM64 APK](https://github.com/curong/AirMic-Releases/releases/download/v1.0.0-alpha.6/AirMic-Next-android-arm64.apk)
+[Windows x64 EXE](https://github.com/curong/AirMic-Releases/releases/download/v1.0.0-alpha.7/AirMic-Next.exe) · [갤럭시 ARM64 APK](https://github.com/curong/AirMic-Releases/releases/download/v1.0.0-alpha.6/AirMic-Next-android-arm64.apk)
 
 PC에서 **기기 기억하기**를 선택하고 QR을 한 번 스캔하세요. 이후 휴대폰에서 **최근 연결**을 누르면 등록된 PC로 음성을 보냅니다. 기본값은 항상 전달입니다. 마이크 사용을 끝내려면 휴대폰에서 **전송 중지**를 누르세요.
 
-양쪽 모두 Alpha 6을 설치하세요. Windows는 코드 서명 전이며 Android 테스트 서명이 달라 이전 Next 앱을 삭제해야 할 수 있습니다. 삭제하면 설정이 초기화됩니다. 기존 0.10과는 QR이 호환되지 않습니다.
+Windows에서 Tailscale이 늦게 켜지거나 등록된 주소가 다시 활성화되면 AirMic이 2초마다 확인해 연결 대기를 자동으로 재개합니다.
 
-[설치 안내](https://curong.github.io/AirMic-Releases/#next) · [변경 사항과 SHA-256](https://github.com/curong/AirMic-Releases/releases/tag/v1.0.0-alpha.6) · [Mac 및 Linux 이전 Alpha 1](https://github.com/curong/AirMic-Releases/releases/tag/v1.0.0-alpha.1)
+갤럭시 Alpha 6은 그대로 사용하세요. Windows는 코드 서명 전이며 Alpha 6보다 오래된 Android 앱은 서명이 다르면 이전 Next 앱을 삭제해야 할 수 있습니다. 삭제하면 설정이 초기화됩니다. 기존 0.10과는 QR이 호환되지 않습니다.
+
+[설치 안내](https://curong.github.io/AirMic-Releases/#next) · [변경 사항과 SHA-256](https://github.com/curong/AirMic-Releases/releases/tag/v1.0.0-alpha.7) · [Mac 및 Linux 이전 Alpha 1](https://github.com/curong/AirMic-Releases/releases/tag/v1.0.0-alpha.1)
 
 ## AirMic 공개 베타 · Windows 0.10.2 / 그 외 0.10.0
 

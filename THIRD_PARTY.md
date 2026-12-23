@@ -30,9 +30,9 @@
 
 Rust 수신기의 의존성 목록과 외부 라이선스 고지는 배포 파일의 THIRD-PARTY.txt에 포함되어 있습니다. Mac에서는 AirMic.app/Contents/Resources에 있습니다. QRCode for JavaScript의 MIT 고지는 QR-LICENSE.txt에 있습니다. [BlackHole](https://github.com/ExistentialAudio/BlackHole)과 Chrome, PulseAudio 및 PipeWire는 별도로 설치하며 배포 파일에 포함하지 않습니다.
 
-## AirMic Next 1.0.0 Alpha 6
+## AirMic Next · Windows Alpha 7 / Android Alpha 6
 
-- [Rust 및 Tauri 의존성, Android APK 라이선스 문서](https://raw.githubusercontent.com/curong/AirMic-Releases/v1.0.0-alpha.6/notices/AirMic-Next-1.0.0-alpha.1.txt)에는 Alpha 6에서 사용하는 winreg와 windows-sys도 포함됩니다. 공통 고지 파일명은 최초 배포 버전을 따릅니다.
+- [Rust 및 Tauri 의존성, Android APK 라이선스 문서](https://raw.githubusercontent.com/curong/AirMic-Releases/v1.0.0-alpha.6/notices/AirMic-Next-1.0.0-alpha.1.txt)에는 두 버전에서 사용하는 winreg와 windows-sys도 포함됩니다. 공통 고지 파일명은 최초 배포 버전을 따릅니다.
 - Android QR 인식에는 [ZXing Android Embedded 4.3.0](https://github.com/journeyapps/zxing-android-embedded/tree/v4.3.0)과 [ZXing Core](https://github.com/zxing/zxing)를 사용합니다. [Apache License 2.0](notices/Apache.txt)
 - VB-CABLE은 별도로 설치합니다.
 
